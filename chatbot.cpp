@@ -8,15 +8,15 @@ public:
     string getQues(string ques) {
         if (ques == "hi" || ques == "hello") {
             return "Hello there!";
-        } else if (ques == "how are you") {
+        } else if (ques == "how are you?") {
             return "I am just a program, but I am doing well.";
         } else if (ques == "what is your name?") {
             return "I am a simple Chatbot.";
          
-        } else if (ques == "what is the addition of 2+2") {
-            return "The result is: 4";
-        } else if (ques == "what is the multiplication of 3*4") {
-            return "The result is: 12";
+        } else if (ques == "what is the addition of 2+2?") {
+            return "The result is: 4.";
+        } else if (ques == "what is the multiplication of 3*4?") {
+            return "The result is: 12.";
         } else {
             return "Sorry, I don't understand that.";
         }
